@@ -8,8 +8,8 @@ using Quantum ESPRESSO (QE) package and EPW module therein as the underlying eng
 NB: The current QR^2-code is developed and tested based on QE of version 7.3.1. 
 We strongly recommend using it with QE-7.3.1 for compatibility.
 
-The QR^2 package consists of two folders, "examples" and "source code", in the current release v1.0.0
-(https://github.com/JoeyyHuang/QR2-code/archive/refs/tags/v1.0.0.tar.gz).
+The QR^2 package consists of two folders, "examples" and "source code", in the current release v1.1.0
+(https://github.com/JoeyyHuang/QR2-code/archive/refs/tags/v1.1.0.tar.gz).
 
 ## PACKAGES
 ```md
